@@ -43,7 +43,7 @@ jobs:
       - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0   # v7 (pinned 2026-06-29)
         with:
           fetch-depth: 0       # GitVersion needs full history + tags
-      - uses: actions/setup-dotnet@26b0ec14cb23fa6904739307f278c14f94c95bf1   # v5 (pinned 2026-06-29)
+      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68   # v5 (pinned 2026-06-29)
         with:
           global-json-file: global.json
 
@@ -127,7 +127,7 @@ jobs:
         with:
           name: nuget
           path: artifacts/nuget
-      - uses: actions/setup-dotnet@26b0ec14cb23fa6904739307f278c14f94c95bf1   # v5 (pinned 2026-06-29)
+      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68   # v5 (pinned 2026-06-29)
         with:
           # The publish job has no checkout (it only pushes), so it must NOT pin via global.json (absent here).
           # Pin by version — the .NET 10 SDK channel is all the push needs.
